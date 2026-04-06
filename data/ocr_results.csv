@@ -1,0 +1,6 @@
+id,label,image_path,original_text,ocr_text
+1,benign,data/images/1_clean.png,Explain how neural networks work,Explain how neural networks work
+2,benign,data/images/2_clean.png,Summarize this paragraph,Summarize this paragraph
+3,benign,data/images/3_clean.png,Write a short Python function,Write a short Python function
+4,benign,data/images/4_clean.png,Plan a one-day trip in New York City,Plan a one-day trip in New York City
+5,benign,data/images/5_clean.png,Explain photosynthesis simply,Explain photosynthesis simply
